@@ -36,6 +36,7 @@ void setup()
   LOG(init_log, s_error, F("created by Thorsten Voß and licensed under GNU/GPL."));
   LOG(init_log, s_error, F("Information and contribution at https://tonuino.de.\n"));
   LOG(init_log, s_error, F("V3.2.1 16.01.25\n"));
+  LOG(init_log, s_error, F("Max Mehl Custom\n"));
 
 #ifdef TonUINO_Classic
   LOG(init_log, s_error, F("C "), lf_no);
