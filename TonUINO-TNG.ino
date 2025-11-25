@@ -44,6 +44,7 @@ void setup()
   LOG(init_log, s_error, F("Information and contribution at https://tonuino.de."));
   LOG(init_log, s_error, F(""));
   LOG(init_log, s_error, TONUINO_TNG_VERSION());
+  LOG(init_log, s_error, F("Max Mehl Custom\n"));
 
 #ifdef TonUINO_Classic
   LOG(init_log, s_error, F("C "), lf_no);
