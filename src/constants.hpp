@@ -77,7 +77,7 @@
 //#define TonUINO_Every
 //#define TonUINO_Every_4808
 //#define ALLinONE
-//#define ALLinONE_Plus
+#define ALLinONE_Plus
 
 // ######################################################################
 
@@ -87,7 +87,7 @@
  *          FIVEBUTTONS  for AiO and AiO+
  */
 //#define THREEBUTTONS
-//#define FIVEBUTTONS
+#define FIVEBUTTONS
 //#define BUTTONS3X3
 
 // ######################################################################
@@ -243,7 +243,7 @@ inline constexpr levelType     dfPlayer_noHeadphoneJackDetectType = levelType::a
  * um die letzte Karte oder den letzten Short Cut wieder abzuspielen, wenn die Play/Pause Taste
  * im Idle State gedrückt wird, in der nächste Zeile den Kommentar entfernen
  */
-//#define REPLAY_ON_PLAY_BUTTON
+#define REPLAY_ON_PLAY_BUTTON
 
 // ######################################################################
 
@@ -258,7 +258,7 @@ inline constexpr levelType     dfPlayer_noHeadphoneJackDetectType = levelType::a
 /* uncomment the below line to store the last played card in EEPROM
  * um die letzte Karte im EEPROM zu speichern, in der nächste Zeile den Kommentar entfernen
  */
-//#define STORE_LAST_CARD
+#define STORE_LAST_CARD
 
 // ######################################################################
 
